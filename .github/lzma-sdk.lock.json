@@ -1,7 +1,7 @@
 {
-  "version": "26.06",
-  "sha256": "1d9da340870b12712e9068be178a4436fbad785486b62aed6e2aa88ea1e3bb65",
-  "archive_url": "https://github.com/ip7z/7zip/releases/download/26.06/lzma2606.7z",
+  "version": "26.07",
+  "sha256": "bdea43c68b8b9aabe38b7c7f4ceac5a837ff3bfffa0fa69cdf71f17e3334b609",
+  "archive_url": "https://github.com/ip7z/7zip/releases/download/26.07/lzma2607.7z",
   "roots": [
     "Asm",
     "C",

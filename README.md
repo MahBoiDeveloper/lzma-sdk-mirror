@@ -25,10 +25,10 @@ The **LZMA SDK** provides the documentation, samples, header files, libraries, a
 </thead>
 <tbody>
 <tr class="odd">
-<td class="Item" style="text-align: center;"><a href="https://github.com/ip7z/7zip/releases/download/26.06/lzma2606.7z">Download</a></td>
+<td class="Item" style="text-align: center;"><a href="https://github.com/ip7z/7zip/releases/download/26.07/lzma2607.7z">Download</a></td>
 <td class="Item" style="text-align: center;">1.7 MB</td>
-<td class="Item" style="text-align: center;">2026-11-06</td>
-<td class="Item" style="text-align: center;">26.06</td>
+<td class="Item" style="text-align: center;">2026-12-29</td>
+<td class="Item" style="text-align: center;">26.07</td>
 <td class="Item">LZMA SDK<br />
 C, C++, C#, Java<br />
 x86/x64/arm64 binaries for Windows</td>
@@ -45,6 +45,7 @@ x86/x64/arm64 binaries for Windows</td>
 
 **What's new:**
 
+- **26.07:** Some bugs and vulnerabilities were fixed.
 - **26.06:** Improved support for split files created by "split" utility in Linux..
 - **26.05:** minor changes.
 - **26.04:** Some bugs and vulnerabilities were fixed.
